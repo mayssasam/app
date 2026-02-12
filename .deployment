@@ -1,0 +1,5 @@
+# Azure App Service deployment configuration
+
+# This file tells Azure how to build and run your MERN application
+
+USE_DEPLOYMENT_EXTENSION_INSTEAD=false

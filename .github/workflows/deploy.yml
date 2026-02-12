@@ -1,0 +1,45 @@
+name: Deploy to Azure
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Set up Node.js
+      uses: actions/setup-node@v3
+      with:
+        node-version: '18'
+    
+    - name: Install dependencies
+      run: npm run install-all
+    
+    - name: Build React frontend
+      run: npm run build
+    
+    - name: Deploy to Azure
+      uses: azure/webapps-deploy@v2
+      with:
+        app-name: 'mern-app-production'  # Change this to your app name
+        publish-profile: ${{ secrets.AZURE_PUBLISH_PROFILE }}
+        package: .
+        slot-name: 'production'
+    
+    - name: Verify Deployment
+      run: |
+        echo "Deployment completed"
+        echo "Monitor your app at: https://mern-app-production.azurewebsites.net/"
+
+  notify-deployment:
+    needs: build-and-deploy
+    runs-on: ubuntu-latest
+    if: always()
+    steps:
+      - name: Send notification
+        run: echo "Deployment status: ${{ job.status }}"

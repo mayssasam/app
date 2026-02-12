@@ -1,0 +1,73 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f5f5f5;
+}
+
+.App-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.App-header h1 {
+  margin: 0 0 15px 0;
+  font-size: 32px;
+}
+
+.status {
+  font-size: 14px;
+  padding: 8px 15px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.status.online {
+  background-color: rgba(76, 175, 80, 0.3);
+  color: #fff;
+}
+
+.status.offline {
+  background-color: rgba(255, 68, 68, 0.3);
+  color: #fff;
+}
+
+.App-main {
+  flex: 1;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.App-footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.App-footer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .App-header h1 {
+    font-size: 24px;
+  }
+
+  .App-main {
+    padding: 20px 10px;
+  }
+
+  .container {
+    max-width: 100%;
+  }
+}

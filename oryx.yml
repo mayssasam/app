@@ -1,0 +1,6 @@
+{
+  "runtime": "node|18.x",
+  "nodeModulesCacheBuiltIn": true,
+  "build": "npm run build && npm install --prefix server",
+  "start": "node server/index.js",
+}

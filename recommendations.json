@@ -1,0 +1,34 @@
+{
+  "recommendations": [
+    {
+      "title": "ES6+ JavaScript Features",
+      "description": "Use modern JavaScript with async/await, arrow functions, and destructuring",
+      "docs": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference"
+    },
+    {
+      "title": "MongoDB Best Practices",
+      "description": "Index your queries, use connection pooling, and monitor performance",
+      "docs": "https://docs.mongodb.com/manual/administration/optimization/"
+    },
+    {
+      "title": "React Performance",
+      "description": "Use React.memo, useMemo, and useCallback for optimization",
+      "docs": "https://react.dev/reference/react/memo"
+    },
+    {
+      "title": "Express Security",
+      "description": "Use helmet.js for security headers and input validation",
+      "docs": "https://helmetjs.github.io/"
+    },
+    {
+      "title": "Environment Configuration",
+      "description": "Never commit .env files, use Azure Configuration instead",
+      "docs": "https://docs.microsoft.com/en-us/azure/app-service/configure-common"
+    },
+    {
+      "title": "Azure App Service Documentation",
+      "description": "Learn about deployment, scaling, and monitoring",
+      "docs": "https://docs.microsoft.com/en-us/azure/app-service/"
+    }
+  ]
+}
